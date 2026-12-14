@@ -1,0 +1,9 @@
+CREATE TABLE Student (
+    id SERIAL PRIMARY KEY,
+    name TEXT,
+    details JSONB
+);
+INSERT INTO Student (name, details) VALUES
+('Arun', '{"age":20,"city":"Chennai","course":"BCA"}'),
+('Bala', '{"age":21,"city":"Salem","course":"BSc"}'),
+('Kumar', '{"age":19,"city":"Madurai","course":"BCA"}');
